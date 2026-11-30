@@ -5,9 +5,11 @@ Seluruh teknik yang dipelajari pada mata kuliah Pengolahan Citra Digital ditulis
 dan dapat dipanggil dari menu aplikasi.
 
 Tugas Besar Pengolahan Citra Digital
-Nama: (isi nama)  |  NIM: (isi NIM)  |  (isi program studi dan universitas)
+1. Asma Elhasna Hamid
+2. Fithri Aura
+3. Selvia Ramadani
 
-Video tutorial: (isi link YouTube)
+Video tutorial: https://youtu.be/r2ydqbVuLKM?si=HMte1115xxCwk28m
 
 ## Fitur
 
